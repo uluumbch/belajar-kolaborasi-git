@@ -1,0 +1,3 @@
+Nama: Nacuwa
+Hobi: Belajar Git
+Kota: Banjarmasin
